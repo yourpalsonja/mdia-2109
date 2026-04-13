@@ -42,3 +42,11 @@ p {
     border-left: 3px solid #ccc;
     font-style: italic;
 }
+
+.cool-style {
+    color: mediumspringgreen;
+    text-decoration: underline;
+    text-decoration-style: wavy;
+    background: lavender;
+    font-size: 24px;
+}

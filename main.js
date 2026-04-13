@@ -2,30 +2,46 @@ console.log(document);
 
 // .querySelector returns FIRST (0th) match to the query
 let selectedElement = document.querySelector(".subtitle");
-let actionButton = document.querySelector(".action-button");
-let isToggled = false;
+let curseButton = document.querySelector(".curse-button");
+let stylingButton = document.querySelector(".styling-button");
 
-actionButton.addEventListener("click", function () {
-    if (isToggled) {
+let isCursed = false;
+let willRun = false;
+
+curseButton.addEventListener("click", function () {
+    if (isCursed) {
         selectedElement.textContent = "👻 spooky";
     } else {
         selectedElement.textContent = "💔 cursed";
     }
-    isToggled = !isToggled;
+    isCursed = !isCursed;
+});
+
+let emojiArray = ["🧯", "🌝", "🎀", "🦐"];
+
+// for loop: initializer, condition
+for (let i = 0; i < emojiArray.length; i++) {
+    debugger;
+    let counter = i;
+    let currentEmoji = emojiArray[counter];
+    debugger;
+}
+
+if (willRun) {
+    console.log("JS RAN THIS LINE");
+    let earlyVariable = "🐣";
+    debugger;
+    console.log("HAVEN'T MADE IT HERE YET");
+    let lateVariable = "🥀";
+    curseButton.textContent = "🪱 EW WOIMS!";
+}
+
+stylingButton.addEventListener("click", function () {
+    document.querySelectorAll(".subtitle").forEach(function (currentTitle) {
+        currentTitle.classList.toggle("cool-style");
+    });
 });
 
 let subSubTitle = document.createElement("h3");
 subSubTitle.textContent = "This is a subtitle I made all by myself!";
 selectedElement.appendChild(subSubTitle);
-
-// .querySelectorAll returns a "NodeList" of all matches
-// "NodeList" is SIMILAR to an array
-// you can peform most array methods on a NodeList
-// let allSubtitles = document.querySelectorAll(".subtitle");
-// console.log(allSubtitles);
-
-if (9 + 0 === 9) {
-    subSubTitle.textContent = "Actually, changed my mind!";
-} else {
-    subSubTitle.textContent = "Actually, changed my mind, again!";
-}
